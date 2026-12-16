@@ -65,7 +65,7 @@ export function renderInstaller(metadata, paths) {
     sidebar_image: "",
     header_image: "",
     uninstaller_header_image: "",
-    main_binary_name: "argus",
+    main_binary_name: "smi-taskmanager",
     main_binary_path: paths.binary,
     bundle_id: metadata.identifier,
     copyright: metadata.copyright,

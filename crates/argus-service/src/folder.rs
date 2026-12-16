@@ -29,7 +29,7 @@ use crate::util::{Handle, UNSAFE_PATH, wide, win};
 /// What an installation keeps in its folder. A folder that holds only these,
 /// or nothing, can be replaced by a new one. In place, remove the main
 /// program last so it stays available if removing the uninstaller fails.
-const OURS: [&str; 2] = ["uninstall.exe", "argus.exe"];
+const OURS: [&str; 3] = ["uninstall.exe", "smi-taskmanager.exe", "argus.exe"];
 
 /// More entries than an installation folder ever holds: not looked through.
 const MAX_ENTRIES: usize = 256;

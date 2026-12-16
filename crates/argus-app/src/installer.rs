@@ -397,7 +397,7 @@ mod native {
         info.Process.dwProcessId != std::process::id()
             && target
                 .file_name()
-                .is_some_and(|name| name.eq_ignore_ascii_case("argus.exe"))
+                .is_some_and(|name| { name.eq_ignore_ascii_case("smi-taskmanager.exe") || name.eq_ignore_ascii_case("argus.exe") })
             && info.Process.ProcessStartTime != FILETIME::default()
             && ![RmService, RmCritical, RmExplorer].contains(&info.ApplicationType)
             && image.is_some_and(|path| same_path(path, target))
@@ -1018,7 +1018,7 @@ mod native {
         if !target.is_absolute()
             || !target
                 .file_name()
-                .is_some_and(|name| name.eq_ignore_ascii_case("argus.exe"))
+                .is_some_and(|name| { name.eq_ignore_ascii_case("smi-taskmanager.exe") || name.eq_ignore_ascii_case("argus.exe") })
         {
             return Some(87);
         }

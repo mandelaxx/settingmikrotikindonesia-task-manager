@@ -7,12 +7,25 @@
 **[settingmikrotikindonesia.com](https://settingmikrotikindonesia.com)** — Jasa Setting MikroTik & Jaringan Remote
 
 [![Rust](https://img.shields.io/badge/Rust-native-DEA584?style=for-the-badge&logo=rust&logoColor=black)](https://www.rust-lang.org/)
-[![Platform](https://img.shields.io/badge/Windows-10_22H2%2B_%C2%B7_11-0078d4?style=for-the-badge&logo=windows&logoColor=white)](#-cara-install)
+[![Platform](https://img.shields.io/badge/Windows-10_22H2%2B_%C2%B7_11-0078d4?style=for-the-badge&logo=windows&logoColor=white)](#-download--install)
+[![Release](https://img.shields.io/github/v/release/mandelaxx/settingmikrotikindonesia-task-manager?style=for-the-badge&color=b91c1c&label=versi)](https://github.com/mandelaxx/settingmikrotikindonesia-task-manager/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/mandelaxx/settingmikrotikindonesia-task-manager/total?style=for-the-badge&color=15803d&label=download)](https://github.com/mandelaxx/settingmikrotikindonesia-task-manager/releases/latest)
 [![Lisensi](https://img.shields.io/badge/Lisensi-AGPL--3.0-15803d?style=for-the-badge)](#-lisensi--atribusi)
 [![Updater](https://img.shields.io/badge/updater-dibuang_total-b91c1c?style=for-the-badge)](#-privasi--keamanan)
 [![Telemetri](https://img.shields.io/badge/telemetri-nol-0f172a?style=for-the-badge)](#-privasi--keamanan)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=B91C1C&center=true&vCenter=true&width=760&lines=Pengganti+Task+Manager+bawaan+sepenuhnya;CPU+per-core+%C2%B7+suhu+%C2%B7+power+real-time;Process+tree+%C2%B7+search+%C2%B7+batch+operations;Tanpa+updater+%C2%B7+tanpa+telemetri+%C2%B7+tanpa+telepon+ke+rumah" alt="SMI Task Manager highlights"/>
+
+<br>
+
+<a href="https://github.com/mandelaxx/settingmikrotikindonesia-task-manager/releases/latest/download/SettingMikrotikIndonesia-TaskManager-v0.8.0-x64-Setup.exe">
+<img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_DOWNLOAD_INSTALLER-Windows_x64_%C2%B7_v0.8.0-b91c1c?style=for-the-badge&logo=windows&logoColor=white" alt="Download installer SMI Task Manager"/>
+</a>
+<a href="https://github.com/mandelaxx/settingmikrotikindonesia-task-manager/releases/latest">
+<img src="https://img.shields.io/badge/%F0%9F%93%A6_SEMUA_RILIS-GitHub_Releases-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Semua rilis"/>
+</a>
+
+**⬇️ Klik tombol merah di atas untuk download installer resmi. Gratis, open-source, tanpa updater, tanpa telemetri.**
 
 <a href="https://wa.me/6285156228106?text=Halo%2C%20saya%20mau%20order%20jasa%20setting%20MikroTik%20dari%20settingmikrotikindonesia.com">
 <img src="https://img.shields.io/badge/%F0%9F%92%AC_Chat_WhatsApp-Order_Jasa_Setting_MikroTik-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Chat WhatsApp"/>
@@ -38,11 +51,12 @@
 
 ## 📖 Daftar Isi
 
+- [Download & Install](#-download--install)
 - [Apa ini?](#-apa-ini)
+- [Galeri screenshot](#-galeri-screenshot)
 - [Fitur lengkap](#-fitur-lengkap)
 - [SMI Task Manager vs Task Manager bawaan](#️-smi-task-manager-vs-task-manager-bawaan)
-- [Screenshot](#-screenshot)
-- [Cara install](#-cara-install)
+- [Shortcut keyboard](#️-shortcut-keyboard)
 - [Build dari source](#️-build-dari-source)
 - [Privasi & keamanan](#-privasi--keamanan)
 - [FAQ](#-faq)
@@ -53,6 +67,34 @@
 
 > [!IMPORTANT]
 > **SettingMikrotikIndonesia Task Manager** adalah build branding penuh SMI: nama, judul jendela, ikon, dan teks aplikasi semuanya SettingMikrotikIndonesia. **Updater dibuang dari kode** — aplikasi ini tidak pernah memeriksa, mengunduh, atau memanggil update ke mana pun. Semua tautan di dalam aplikasi mengarah ke [settingmikrotikindonesia.com](https://settingmikrotikindonesia.com) dan [github.com/mandelaxx](https://github.com/mandelaxx).
+
+## ⬇️ Download & Install
+
+<div align="center">
+
+<a href="https://github.com/mandelaxx/settingmikrotikindonesia-task-manager/releases/latest/download/SettingMikrotikIndonesia-TaskManager-v0.8.0-x64-Setup.exe">
+<img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_DOWNLOAD_SEKARANG-SettingMikrotikIndonesia_Task_Manager_v0.8.0-b91c1c?style=for-the-badge&logo=windows&logoColor=white" alt="Download SMI Task Manager"/>
+</a>
+
+| 📦 Paket | 🖥️ Platform | 📌 Isi |
+|---|---|---|
+| **Installer resmi** | Windows 10 22H2+ / 11 x64 | `smi-taskmanager.exe`, shortcut, uninstaller, setup privileged service & pengganti Task Manager dari dalam aplikasi |
+
+</div>
+
+1. Klik **DOWNLOAD SEKARANG** di atas.
+2. Jalankan `SettingMikrotikIndonesia-TaskManager-v0.8.0-x64-Setup.exe` dan setujui izin administrator.
+3. Buka **SettingMikrotikIndonesia** dari Desktop atau Start Menu.
+4. Masuk **Settings → Permissions**, aktifkan **Privileged service**, **Kernel sensors**, lalu **Replace Task Manager**.
+5. Tekan **`Ctrl+Shift+Esc`** — Task Manager sekarang membuka SMI Task Manager. ⚡
+
+> [!TIP]
+> Installer belum ditandatangani sertifikat code-signing komersial, jadi Windows SmartScreen dapat menampilkan peringatan pada unduhan pertama. Pilih **More info → Run anyway** hanya bila file berasal dari halaman Releases resmi repo ini. SHA-256 asset dicantumkan di catatan rilis untuk verifikasi.
+
+> [!WARNING]
+> Aplikasi ini sengaja **tidak mempunyai auto-update**. Versi baru diunduh manual dari halaman [Releases](https://github.com/mandelaxx/settingmikrotikindonesia-task-manager/releases/latest), sehingga tidak ada proses latar yang menghubungi server update.
+
+---
 
 ## 🚀 Apa ini?
 
@@ -125,28 +167,74 @@ Task Manager bawaan Windows berhenti berkembang: tidak ada suhu CPU, tidak ada p
 | Menggantikan `Ctrl+Shift+Esc` | ✅ dirinya sendiri | — |
 | Telemetri / updater yang menelepon keluar | ❌ tidak ada | ⚠️ ada |
 
-## 📸 Screenshot
+## 📸 Galeri Screenshot
 
 <div align="center">
 
-<img src="docs/images/screenshot.png" alt="SettingMikrotikIndonesia Task Manager" width="100%"/>
+<img src="docs/images/processes.png" alt="Processes - SettingMikrotikIndonesia Task Manager" width="100%"/>
 
-*Daftar proses dengan brand SettingMikrotikIndonesia, badge Administrator, tema terang.*
+### 🗂️ Processes — semua proses, pohon proses, pencarian, dan detail perangkat dalam satu layar
 
 </div>
 
-## 📥 Cara install
+| 📊 Performance CPU | 🧠 Performance Memory |
+|---|---|
+| <img src="docs/images/performance-cpu.png" alt="Performance CPU" width="100%"/> | <img src="docs/images/performance-memory.png" alt="Performance Memory" width="100%"/> |
+| Utilisasi, clock real-time, suhu, watt, thread, handle, dan uptime. | Komposisi RAM, cache, pool, commit, kecepatan, dan slot memori. |
+
+| 💿 Performance Disk | 🌐 Performance Network |
+|---|---|
+| <img src="docs/images/performance-disk.png" alt="Performance Disk" width="100%"/> | <img src="docs/images/performance-network.png" alt="Performance Network" width="100%"/> |
+| Active time, throughput baca/tulis, response time, kapasitas, dan tipe SSD. | Throughput receive/send, link speed, adapter, dan detail koneksi. |
+
+| ⚙️ Services | 🚀 Startup |
+|---|---|
+| <img src="docs/images/services.png" alt="Services" width="100%"/> | <img src="docs/images/startup.png" alt="Startup" width="100%"/> |
+| Status, PID, startup type, dan deskripsi seluruh service Windows. | Program login beserta publisher, lokasi, status, dan command. |
+
+| 🔌 Connections | 🕘 History |
+|---|---|
+| <img src="docs/images/connections.png" alt="Connections" width="100%"/> | <img src="docs/images/history.png" alt="History" width="100%"/> |
+| Port listening, koneksi established, UDP, protokol, dan proses pemiliknya. | Grafik historis CPU, memori, disk, jaringan, GPU, baterai, dan suhu. |
+
+| 🧩 Components | 🎨 Settings |
+|---|---|
+| <img src="docs/images/components.png" alt="Components" width="100%"/> | <img src="docs/images/settings.png" alt="Settings" width="100%"/> |
+| Tray, desktop monitor, taskbar monitor, dan komponen pemantauan tambahan. | Bahasa, tema, posisi navigasi, skala antarmuka, font, dan preferensi. |
+
+<div align="center">
+
+<img src="docs/images/about.png" alt="About SettingMikrotikIndonesia Task Manager" width="88%"/>
+
+### ℹ️ About — identitas SettingMikrotikIndonesia, website, repository, download, dan dukungan
+
+</div>
+
+> [!NOTE]
+> Screenshot diambil dari aplikasi yang berjalan nyata. Alamat IP, MAC address, dan command startup pada beberapa gambar disensor demi keamanan sebelum diterbitkan.
+
+## 🧭 Sesudah Install: Aktifkan Fitur Penuh
 
 > [!NOTE]
 > Butuh Windows 10 22H2+ atau Windows 11 (x64/ARM64) dan GPU DirectX 11. Hak administrator diperlukan untuk privileged service dan sensor kernel.
 
-1. **Build dari source** (lihat di bawah) atau gunakan binary hasil build `smi-taskmanager.exe`.
-2. Jalankan aplikasi, selesaikan wizard sambutan.
-3. Buka **Settings → Permissions**, lalu aktifkan berurutan:
+1. Jalankan aplikasi dari shortcut Desktop/Start Menu dan selesaikan wizard sambutan.
+2. Buka **Settings → Permissions**, lalu aktifkan berurutan:
    - **Privileged service** — agar data proses sistem terbaca penuh.
    - **Kernel sensors** — memasang driver sensor PawnIO untuk suhu/power CPU.
    - **Replace Task Manager → Enable replacement** — `Ctrl+Shift+Esc` kini membuka SMI Task Manager.
-4. Opsional: aktifkan **taskbar monitor** dan **autostart** agar selalu siap di tray.
+3. Opsional: aktifkan **taskbar monitor** dan **autostart** agar selalu siap di tray.
+
+## ⌨️ Shortcut Keyboard
+
+| Shortcut | Fungsi |
+|---|---|
+| `Ctrl+Shift+Esc` | Membuka SMI Task Manager sesudah replacement aktif |
+| `Ctrl+Alt+Esc` | Menampilkan/menyembunyikan jendela dari mana pun |
+| `Ctrl+1` … `Ctrl+9` | Pindah halaman Processes sampai About |
+| `Ctrl+F` atau `/` | Fokus pencarian halaman aktif |
+| `Ctrl+Shift+C` | Menyalin detail proses terpilih |
+| Tahan `Ctrl` | Pause sementara update Processes/Performance |
 
 ## 🛠️ Build dari source
 
@@ -158,6 +246,7 @@ cd settingmikrotikindonesia-task-manager
 rustup default stable-x86_64-pc-windows-msvc
 node scripts/build.mjs --quick   # build cepat untuk uji
 node scripts/build.mjs           # build release penuh
+node scripts/build.mjs --installer # build release + installer NSIS
 ```
 
 <details>
@@ -188,6 +277,12 @@ flowchart LR
 - 🔗 **Tautan bersih** — semua link di aplikasi menuju [settingmikrotikindonesia.com](https://settingmikrotikindonesia.com) dan [github.com/mandelaxx](https://github.com/mandelaxx).
 - 🛡️ **Otorisasi ketat** — privileged service hanya melayani klien milik SID pemilik yang terdaftar.
 - ↩️ **Bisa dibalikkan** — matikan "Replace Task Manager" di Settings dan Task Manager bawaan kembali seperti semula.
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:b91c1c,100:0f172a&height=8&section=header" width="100%"/>
+
+</div>
 
 ## ❓ FAQ
 
@@ -223,7 +318,7 @@ Tidak. Updater dibuang dari kode dan tidak ada telemetri. Satu-satunya tautan ke
 
 <br>
 
-Tarik source terbaru dari repo ini dan build ulang, atau tunggu rilis berikutnya dari SettingMikrotikIndonesia. Sengaja tidak ada update otomatis — kamu yang memegang kendali penuh atas mesinmu.
+Unduh installer terbaru dari halaman Releases repo ini, atau tarik source terbaru dan build ulang. Sengaja tidak ada update otomatis — kamu yang memegang kendali penuh atas mesinmu.
 
 </details>
 
