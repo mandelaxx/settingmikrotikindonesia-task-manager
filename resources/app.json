@@ -1,0 +1,24 @@
+{
+  "productName": "SettingMikrotikIndonesia",
+  "version": "0.8.0",
+  "identifier": "dev.argus.taskmanager",
+  "publisher": "SettingMikrotikIndonesia",
+  "copyright": "© 2026 SettingMikrotikIndonesia",
+  "homepage": "https://settingmikrotikindonesia.com",
+  "community": {
+    "url": "https://github.com/mandelaxx/settingmikrotikindonesia-task-manager",
+    "group": "",
+    "channel": "https://github.com/mandelaxx/settingmikrotikindonesia-task-manager"
+  },
+  "window": {
+    "width": 1000,
+    "height": 680,
+    "minWidth": 309,
+    "minHeight": 312
+  },
+  "updater": {
+    "pubkey": "",
+    "pqPubkeys": [],
+    "pqRequired": false
+  }
+}
