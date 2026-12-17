@@ -324,7 +324,18 @@ Unduh installer terbaru dari halaman Releases repo ini, atau tarik source terbar
 
 ## 💬 Butuh jasa setting MikroTik?
 
-Di balik aplikasi ini ada **Muhammad Mandela** — jasa setting MikroTik & jaringan remote untuk ISP, RT/RW Net, kantor, dan rumahan di seluruh Indonesia.
+Di balik aplikasi ini ada **Muhammad Mandela** — mengerjakan jasa setting MikroTik & jaringan remote setiap hari:
+
+- 🌐 **NAP & ISP** — desain dan setting jaringan skala provider, BGP, OSPF, routing, bandwidth management
+- 🏘️ **RT/RW Net** — PPPoE, hotspot voucher, RADIUS, billing, isolir otomatis
+- ⚖️ **Load balancing & failover** — multi-WAN, PCC, NTH, ECMP, backup jalur otomatis
+- 🔌 **Fiber optik** — OLT GPON/EPON, provisioning ONT/ONU, GenieACS TR-069, desain FTTH
+- 🛡️ **Keamanan jaringan** — firewall, mangle, NAT, anti-bruteforce, VPN L2TP/WireGuard/PPTP
+- 📶 **WiFi & hotspot** — access point, roaming, portal login, voucher
+- 🖥️ **Server & software** — Linux, FreeRADIUS, billing ISP, monitoring watchdog 24/7, website ISP
+- 🔧 **Troubleshooting remote** — analisa log, traffic, latency, packet loss, sampai beres
+
+Semua pengerjaan remote untuk seluruh Indonesia, garansi 30 hari, coba dulu 24 jam tanpa DP.
 
 <div align="center">
 
